@@ -1,2 +1,3 @@
-# cpp-digital-clock
-Live-Digitaluhr im Sekundentakt in C++ (mit &lt;chrono> und &lt;thread>)
+# ⏰ Live-Digitaluhr in C++
+
+Eine sekundengenaue Terminal-Digitaluhr von **FreeCoder-DE**, programmiert in **C++** mit `<chrono>`, `<thread>` und `<iomanip>`.
